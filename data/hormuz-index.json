@@ -1,5 +1,5 @@
 {
-    "asOf": "2026-12-16T19:30:04.595Z",
+    "asOf": "2026-12-17T16:00:10.138Z",
     "disclaimer": "Informational only. Not investment, financial, legal, or tax advice. Not a benchmark for any financial instrument.",
     "indices": {
         "crisisPressure": {
@@ -9,25 +9,24 @@
                     "asOf": "2026-12-13T00:00:00Z",
                     "contribution": 38.95126050420168,
                     "health": "fresh",
-                    "provisional": true,
                     "raw": 4.369747899159664,
                     "score": 97.3781512605042,
                     "weight": 0.39999999999999997
                 },
                 "brentOptionsDread": {
-                    "asOf": "2026-12-16T19:14:01.000Z",
-                    "contribution": 12.437333333333335,
+                    "asOf": "2026-12-17T15:43:47.000Z",
+                    "contribution": 12.757333333333332,
                     "health": "fresh",
-                    "raw": 38.74,
-                    "score": 46.64000000000001,
+                    "raw": 39.19,
+                    "score": 47.839999999999996,
                     "weight": 0.26666666666666666
                 },
                 "gdeltEventPressure": {
-                    "asOf": "2026-12-16T19:00:12.210Z",
-                    "contribution": 21.72629141755894,
+                    "asOf": "2026-12-17T14:53:50.000Z",
+                    "contribution": 21.23567460628325,
                     "health": "fresh",
-                    "raw": 19.829903271289865,
-                    "score": 65.17887425267682,
+                    "raw": 18.697710629884426,
+                    "score": 63.707023818849756,
                     "weight": 0.3333333333333333
                 },
                 "insuranceMultiple": {
@@ -62,7 +61,7 @@
                 "anchor24h": 88,
                 "anchor24hMethodologyVersion": "0.7.30",
                 "anchor7dMethodologyVersion": "0.7.30",
-                "decayed": 88.04,
+                "decayed": 87.91,
                 "decidingInput": {
                     "asOf": "2026-12-13T00:00:00.000Z",
                     "key": "aisTransitDeviation"
@@ -71,8 +70,8 @@
                 "note": "Components sum to rawComposite (\u03a3 score \u00d7 weight). An override then applied: one component scored 75 or more, so the composite became max(component) \u00d7 0.9 = preDecayValue (87.64), which is what the smoothing below acts on. While an override is active the other components do not move the published value. The published value applies anti-whipsaw smoothing: asymmetric decay (36h halflife) then per-24h rails (max +25 / -10). smoothedValue rounds to value (88). Method: https://straits.live/methodology#index-smoothing",
                 "overrideApplied": true,
                 "preDecayValue": 87.64,
-                "rawComposite": 73.11,
-                "smoothedValue": 88.04
+                "rawComposite": 72.94,
+                "smoothedValue": 87.91
             },
             "value": 88
         },
@@ -80,44 +79,44 @@
             "band": "elevated",
             "components": {
                 "brentTermStructureSlope": {
-                    "asOf": "2026-12-16T18:47:00.000Z",
-                    "contribution": 20.78222222222222,
+                    "asOf": "2026-12-17T15:17:13.000Z",
+                    "contribution": 20.817777777777774,
                     "deliveryMonth": "G27",
                     "health": "fresh",
-                    "raw": 8.19,
-                    "score": 77.93333333333334,
+                    "raw": 8.21,
+                    "score": 78.06666666666668,
                     "totalVolumeUsd": null,
                     "weight": 0.2666666666666666
                 },
                 "kalshiForwardContracts": {
-                    "asOf": "2026-12-16T19:15:07.987Z",
-                    "contribution": 18.737296870384846,
+                    "asOf": "2026-12-17T15:45:08.018Z",
+                    "contribution": 18.780157425240624,
                     "health": "fresh",
-                    "raw": 0.9368648435192425,
-                    "score": 93.68648435192425,
-                    "totalVolumeUsd": 9202798.290000001,
+                    "raw": 0.9390078712620314,
+                    "score": 93.90078712620314,
+                    "totalVolumeUsd": 9219578.729999999,
                     "volumeNote": "Kalshi reports volume as a count of contracts traded, not dollars, so totalVolumeUsd on this component is a contract count despite its name.",
                     "volumeUnit": "contracts",
                     "weight": 0.19999999999999996
                 },
                 "manifoldForwardContracts": {
-                    "asOf": "2026-12-16T19:15:07.987Z",
+                    "asOf": "2026-12-17T15:45:08.018Z",
                     "contribution": 0,
                     "health": "stale",
-                    "raw": 0.18019170195819034,
+                    "raw": 0.17820882089757126,
                     "reason": "below_liquidity_floor",
-                    "score": 18.019170195819033,
-                    "totalVolumeUsd": 3756.2578218038852,
+                    "score": 17.820882089757127,
+                    "totalVolumeUsd": 3820.322763579979,
                     "volumeUnit": "usd",
                     "weight": 0
                 },
                 "polymarketAggregate": {
-                    "asOf": "2026-12-16T19:15:07.987Z",
-                    "contribution": 13.86755756473796,
+                    "asOf": "2026-12-17T15:45:08.018Z",
+                    "contribution": 13.795470058604371,
                     "health": "fresh",
-                    "raw": 0.2600167043388368,
-                    "score": 26.001670433883678,
-                    "totalVolumeUsd": 116977580.472449,
+                    "raw": 0.258665063598832,
+                    "score": 25.8665063598832,
+                    "totalVolumeUsd": 117274287.90782201,
                     "volumeUnit": "usd",
                     "weight": 0.5333333333333332
                 }
@@ -135,23 +134,39 @@
                 ],
                 "note": "manifoldForwardContracts (nominal 25%, stale) stood down because its market is below the liquidity floor. Nominal weight redistributed across the remaining fresh components: the published component weights are renormalized, not the methodology defaults."
             },
-            "delta24h": 0,
-            "delta7d": -3,
+            "delta24h": 1,
+            "delta7d": -1,
             "indexHealth": "fresh",
-            "inputsAsOf": "2026-12-16T18:47:00.000Z",
+            "inputsAsOf": "2026-12-17T15:17:13.000Z",
+            "nearExpiryContracts": {
+                "contracts": [
+                    {
+                        "hoursLeft": 320,
+                        "id": "manifold_nAqNZEZsLN",
+                        "question": "Strait of Hormuz traffic returns to normal by December 31? [Polymarket]",
+                        "resolvesAt": "2026-12-30T23:59:00.000Z",
+                        "venue": "manifold",
+                        "volumeUnit": "usd",
+                        "volumeUsd": 137.18372349962834,
+                        "weightRemaining": 0.9522
+                    }
+                ],
+                "note": "1 contract feeding this forecast close within 14 days: manifold \"Strait of Hormuz traffic returns to normal by December 31? [Polymarket]\" closes in 320h, $0.00M lifetime volume, carrying 95% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight. Listed here only if it actually matches its venue's Escalation Forecast pattern set (see /methodology); a contract closing soon on a tracked venue that does not feed a component (e.g. it hits no escalation pattern, or Polymarket's dated-agreement exclusion) is left off. Since methodology v0.6.0 a matched contract's weight tapers linearly to zero over its final 14 days, because a dated contract prices the calendar rather than the strait as its deadline arrives, and de-escalation-framed contracts get orientation-inverted so that reads as near-certain escalation. The taper also means these contracts leave the pool carrying almost no weight, so their departure is not a step in the published value. Since v0.7.29 the weight a contract loses passes to the contracts closing after it, in proportion to their volume, so weightRemaining is the taper factor on the contract's own volume and a later contract can carry more than its own volume. Full contract list: https://straits.live/api/v1/markets",
+                "taperStartDays": 14
+            },
             "reconciliation": {
                 "anchor24h": 53,
                 "anchor24hMethodologyVersion": "0.7.30",
                 "anchor7dMethodologyVersion": "0.7.30",
-                "decayed": 53.48,
+                "decayed": 53.95,
                 "hoursSincePrevious": 0.17,
-                "note": "Components sum to rawComposite (\u03a3 score \u00d7 weight). No override applied this tick, so preDecayValue equals rawComposite. The published value applies anti-whipsaw smoothing: asymmetric decay (36h halflife) then per-24h rails (max +25 / -10). smoothedValue rounds to value (53). Method: https://straits.live/methodology#index-smoothing",
+                "note": "Components sum to rawComposite (\u03a3 score \u00d7 weight). No override applied this tick, so preDecayValue equals rawComposite. The published value applies anti-whipsaw smoothing: asymmetric decay (36h halflife) then per-24h rails (max +25 / -10). smoothedValue rounds to value (54). Method: https://straits.live/methodology#index-smoothing",
                 "overrideApplied": false,
                 "preDecayValue": 53.39,
                 "rawComposite": 53.39,
-                "smoothedValue": 53.48
+                "smoothedValue": 53.95
             },
-            "value": 53
+            "value": 54
         }
     },
     "methodologyUrl": "https://straits.live/methodology#hormuz-index",
