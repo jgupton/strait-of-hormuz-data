@@ -1,5 +1,5 @@
 {
-    "asOf": "2026-12-18T15:50:04.914Z",
+    "asOf": "2026-12-21T19:20:04.840Z",
     "disclaimer": "Informational only. Not investment, financial, legal, or tax advice. Not a benchmark for any financial instrument.",
     "indices": {
         "crisisPressure": {
@@ -14,19 +14,19 @@
                     "weight": 0.39999999999999997
                 },
                 "brentOptionsDread": {
-                    "asOf": "2026-12-18T15:31:46.000Z",
-                    "contribution": 13.162666666666665,
+                    "asOf": "2026-12-21T18:54:47.000Z",
+                    "contribution": 11.768888888888887,
                     "health": "fresh",
-                    "raw": 39.76,
-                    "score": 49.35999999999999,
+                    "raw": 37.8,
+                    "score": 44.133333333333326,
                     "weight": 0.26666666666666666
                 },
                 "gdeltEventPressure": {
-                    "asOf": "2026-12-18T15:35:04.000Z",
-                    "contribution": 20.008880495222513,
+                    "asOf": "2026-12-21T19:03:15.000Z",
+                    "contribution": 20.12316940561851,
                     "health": "fresh",
-                    "raw": 15.866647296667336,
-                    "score": 60.02664148566754,
+                    "raw": 16.130390936042712,
+                    "score": 60.36950821685553,
                     "weight": 0.3333333333333333
                 },
                 "insuranceMultiple": {
@@ -38,7 +38,7 @@
                     "weight": 0
                 }
             },
-            "confidence": 8,
+            "confidence": 9,
             "confidenceNote": "Dispersion band, not a certainty score: the weighted standard deviation of the component scores, scaled by 0.4 and clamped 2-15. Higher means the inputs disagree with each other more, not that the reading is more certain; lower means they agree. Method: https://straits.live/methodology#confidence",
             "degraded": {
                 "components": [
@@ -61,7 +61,7 @@
                 "anchor24h": 88,
                 "anchor24hMethodologyVersion": "0.7.30",
                 "anchor7dMethodologyVersion": "0.7.30",
-                "decayed": 87.81,
+                "decayed": 87.68,
                 "decidingInput": {
                     "asOf": "2026-12-13T00:00:00.000Z",
                     "key": "aisTransitDeviation"
@@ -70,58 +70,57 @@
                 "note": "Components sum to rawComposite (\u03a3 score \u00d7 weight). An override then applied: one component scored 75 or more, so the composite became max(component) \u00d7 0.9 = preDecayValue (87.64), which is what the smoothing below acts on. While an override is active the other components do not move the published value. The published value applies anti-whipsaw smoothing: asymmetric decay (36h halflife) then per-24h rails (max +25 / -10). smoothedValue rounds to value (88). Method: https://straits.live/methodology#index-smoothing",
                 "overrideApplied": true,
                 "preDecayValue": 87.64,
-                "rawComposite": 72.12,
-                "smoothedValue": 87.81
+                "rawComposite": 70.84,
+                "smoothedValue": 87.68
             },
             "value": 88
         },
         "escalationProbability": {
-            "band": "elevated",
+            "band": "high",
             "components": {
                 "brentTermStructureSlope": {
-                    "asOf": "2026-12-18T15:15:48.000Z",
-                    "contribution": 22.506666666666664,
-                    "deliveryMonth": "G27",
+                    "asOf": "2026-12-21T18:48:59.000Z",
+                    "contribution": 22.09777777777777,
                     "health": "fresh",
-                    "raw": 9.16,
-                    "score": 84.4,
+                    "raw": 8.93,
+                    "score": 82.86666666666666,
                     "totalVolumeUsd": null,
                     "weight": 0.2666666666666666
                 },
                 "kalshiForwardContracts": {
-                    "asOf": "2026-12-18T15:45:10.922Z",
-                    "contribution": 18.6473637431952,
+                    "asOf": "2026-12-21T19:15:08.127Z",
+                    "contribution": 18.281138972953194,
                     "health": "fresh",
-                    "raw": 0.9323681871597603,
-                    "score": 93.23681871597603,
-                    "totalVolumeUsd": 8985827.589880848,
+                    "raw": 0.91405694864766,
+                    "score": 91.40569486476599,
+                    "totalVolumeUsd": 7766294.886608825,
                     "volumeNote": "Kalshi reports volume as a count of contracts traded, not dollars, so totalVolumeUsd on this component is a contract count despite its name.",
                     "volumeUnit": "contracts",
                     "weight": 0.19999999999999996
                 },
                 "manifoldForwardContracts": {
-                    "asOf": "2026-12-18T15:45:10.922Z",
+                    "asOf": "2026-12-21T19:15:08.127Z",
                     "contribution": 0,
                     "health": "stale",
-                    "raw": 0.14404514126109802,
+                    "raw": 0.2783673564213138,
                     "reason": "below_liquidity_floor",
-                    "score": 14.404514126109802,
-                    "totalVolumeUsd": 3754.2345848275368,
+                    "score": 27.836735642131384,
+                    "totalVolumeUsd": 2917.480063048832,
                     "volumeUnit": "usd",
                     "weight": 0
                 },
                 "polymarketAggregate": {
-                    "asOf": "2026-12-18T15:45:10.922Z",
-                    "contribution": 14.729074948600555,
+                    "asOf": "2026-12-21T19:15:08.127Z",
+                    "contribution": 20.804997451153394,
                     "health": "fresh",
-                    "raw": 0.2761701552862605,
-                    "score": 27.617015528626048,
-                    "totalVolumeUsd": 114334260.35086623,
+                    "raw": 0.3900937022091262,
+                    "score": 39.00937022091262,
+                    "totalVolumeUsd": 89034436.82570879,
                     "volumeUnit": "usd",
                     "weight": 0.5333333333333332
                 }
             },
-            "confidence": 12,
+            "confidence": 10,
             "confidenceNote": "Dispersion band, not a certainty score: the weighted standard deviation of the component scores, scaled by 0.4 and clamped 2-15. Higher means the inputs disagree with each other more, not that the reading is more certain; lower means they agree. Method: https://straits.live/methodology#confidence",
             "degraded": {
                 "components": [
@@ -134,169 +133,159 @@
                 ],
                 "note": "manifoldForwardContracts (nominal 25%, stale) stood down because its market is below the liquidity floor. Nominal weight redistributed across the remaining fresh components: the published component weights are renormalized, not the methodology defaults."
             },
-            "delta24h": 2,
-            "delta7d": 1,
+            "delta24h": 1,
+            "delta7d": 7,
             "indexHealth": "fresh",
-            "inputsAsOf": "2026-12-18T15:15:48.000Z",
+            "inputsAsOf": "2026-12-21T18:48:59.000Z",
             "nearExpiryContracts": {
                 "contracts": [
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_665374",
                         "question": "Will the U.S. invade Iran before 2027?",
                         "resolvesAt": "2027-01-01T04:59:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 83874799.730471,
-                        "weightRemaining": 0.9675
+                        "volumeUsd": 84566271.893714,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_2176270",
                         "question": "Strait of Hormuz traffic returns to normal by December 31?",
                         "resolvesAt": "2027-01-01T04:59:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 19243356.048249,
-                        "weightRemaining": 0.9675
+                        "volumeUsd": 19376145.632569,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_3128886",
                         "question": "US announces end of Iranian blockade by December 31, 2026?",
                         "resolvesAt": "2027-01-01T04:59:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 8527823.294089,
-                        "weightRemaining": 0.9675
+                        "volumeUsd": 8607671.385352,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 320,
+                        "hoursLeft": 245,
                         "id": "kalshi_KXHORMUZNORM-26MAR17-B270101",
                         "question": "Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by the IMF PortWatch be above 60 before January 1, 2027? (Before Jan 1, 2027)",
                         "resolvesAt": "2027-01-01T00:00:00.000Z",
                         "venue": "kalshi",
                         "volumeUnit": "contracts",
-                        "volumeUsd": 5834741.27,
-                        "weightRemaining": 0.9527
+                        "volumeUsd": 5917499.21,
+                        "weightRemaining": 0.728
                     },
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_3128768",
                         "question": "Iran full airspace closure by December 31?",
                         "resolvesAt": "2027-01-01T04:59:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 2205167.010182,
-                        "weightRemaining": 0.9675
+                        "volumeUsd": 2218846.679361,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_1170144",
                         "question": "Will the US officially declare war on Iran by December 31, 2026?",
                         "resolvesAt": "2027-01-01T04:59:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 1043411.309049,
-                        "weightRemaining": 0.9675
+                        "volumeUsd": 1064392.441216,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_2849424",
                         "question": "Will Strait of Hormuz traffic not return to normal in 2026?",
                         "resolvesAt": "2027-01-01T05:00:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 488517.072035,
-                        "weightRemaining": 0.9676
+                        "volumeUsd": 488794.152035,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "polymarket_2824614",
                         "question": "Iran charges Hormuz fees by December 31?",
                         "resolvesAt": "2027-01-01T04:59:00.000Z",
                         "venue": "polymarket",
                         "volumeUnit": "usd",
-                        "volumeUsd": 394143.142143,
-                        "weightRemaining": 0.9675
+                        "volumeUsd": 397577.706777,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 325,
-                        "id": "polymarket_3708624",
-                        "question": "Trump renames Strait of Hormuz to \"Strait of Trump\" by December 31?",
-                        "resolvesAt": "2027-01-01T04:59:00.000Z",
-                        "venue": "polymarket",
-                        "volumeUnit": "usd",
-                        "volumeUsd": 156571.725478,
-                        "weightRemaining": 0.9675
-                    },
-                    {
-                        "hoursLeft": 325,
+                        "hoursLeft": 250,
                         "id": "manifold_q2CZUhn500",
                         "question": "Will the US invade Iran before the end of 2026?",
                         "resolvesAt": "2027-01-01T05:00:00.000Z",
                         "venue": "manifold",
                         "volumeUnit": "usd",
-                        "volumeUsd": 2260.3748562581195,
-                        "weightRemaining": 0.9676
+                        "volumeUsd": 2271.9427108613127,
+                        "weightRemaining": 0.7429
                     },
                     {
-                        "hoursLeft": 320,
+                        "hoursLeft": 245,
                         "id": "manifold_RqZ5ltIL2t",
                         "question": "Will the U.S. deploy 1000 ground troops in Iran in 2026?",
                         "resolvesAt": "2026-12-31T23:59:00.000Z",
                         "venue": "manifold",
                         "volumeUnit": "usd",
                         "volumeUsd": 922.1278840668417,
-                        "weightRemaining": 0.9526
+                        "weightRemaining": 0.728
                     },
                     {
-                        "hoursLeft": 313,
+                        "hoursLeft": 237,
                         "id": "manifold_d2Npg068t5",
                         "question": "Will America send troops to Iran?",
                         "resolvesAt": "2026-12-31T16:42:00.000Z",
                         "venue": "manifold",
                         "volumeUnit": "usd",
-                        "volumeUsd": 302.1383101844998,
-                        "weightRemaining": 0.931
+                        "volumeUsd": 312.7864101844998,
+                        "weightRemaining": 0.7063
                     },
                     {
-                        "hoursLeft": 296,
+                        "hoursLeft": 221,
                         "id": "manifold_nAqNZEZsLN",
                         "question": "Strait of Hormuz traffic returns to normal by December 31? [Polymarket]",
                         "resolvesAt": "2026-12-30T23:59:00.000Z",
                         "venue": "manifold",
                         "volumeUnit": "usd",
-                        "volumeUsd": 193.64927897673942,
-                        "weightRemaining": 0.8812
+                        "volumeUsd": 201.18496889216593,
+                        "weightRemaining": 0.6566
                     },
                     {
-                        "hoursLeft": 320,
+                        "hoursLeft": 245,
                         "id": "manifold_uELA9Uhg0R",
                         "question": "Will 200 or more ships cross the straight of Hormuz in a day in 2026?",
                         "resolvesAt": "2026-12-31T23:59:00.000Z",
                         "venue": "manifold",
                         "volumeUnit": "usd",
                         "volumeUsd": 139.29832855468348,
-                        "weightRemaining": 0.9526
+                        "weightRemaining": 0.728
                     }
                 ],
-                "note": "14 contracts feeding this forecast close within 14 days: polymarket \"Will the U.S. invade Iran before 2027?\" closes in 325h, $83.87M lifetime volume, carrying 97% of its volume as weight when its venue is active; polymarket \"Strait of Hormuz traffic returns to normal by December 31?\" closes in 325h, $19.24M lifetime volume, carrying 97% of its volume as weight when its venue is active; polymarket \"US announces end of Iranian blockade by December 31, 2026?\" closes in 325h, $8.53M lifetime volume, carrying 97% of its volume as weight when its venue is active; kalshi \"Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by the IMF PortWatch be above 60 before January 1, 2027? (Before Jan 1, 2027)\" closes in 320h, 5,834,741 contracts lifetime volume, carrying 95% of its volume as weight when its venue is active; polymarket \"Iran full airspace closure by December 31?\" closes in 325h, $2.21M lifetime volume, carrying 97% of its volume as weight when its venue is active; polymarket \"Will the US officially declare war on Iran by December 31, 2026?\" closes in 325h, $1.04M lifetime volume, carrying 97% of its volume as weight when its venue is active; polymarket \"Will Strait of Hormuz traffic not return to normal in 2026?\" closes in 325h, $0.49M lifetime volume, carrying 97% of its volume as weight when its venue is active; polymarket \"Iran charges Hormuz fees by December 31?\" closes in 325h, $0.39M lifetime volume, carrying 97% of its volume as weight when its venue is active; polymarket \"Trump renames Strait of Hormuz to \"Strait of Trump\" by December 31?\" closes in 325h, $0.16M lifetime volume, carrying 97% of its volume as weight when its venue is active; manifold \"Will the US invade Iran before the end of 2026?\" closes in 325h, $0.00M lifetime volume, carrying 97% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Will the U.S. deploy 1000 ground troops in Iran in 2026?\" closes in 320h, $0.00M lifetime volume, carrying 95% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Will America send troops to Iran?\" closes in 313h, $0.00M lifetime volume, carrying 93% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Strait of Hormuz traffic returns to normal by December 31? [Polymarket]\" closes in 296h, $0.00M lifetime volume, carrying 88% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Will 200 or more ships cross the straight of Hormuz in a day in 2026?\" closes in 320h, $0.00M lifetime volume, carrying 95% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight. Listed here only if it actually matches its venue's Escalation Forecast pattern set (see /methodology); a contract closing soon on a tracked venue that does not feed a component (e.g. it hits no escalation pattern, or Polymarket's dated-agreement exclusion) is left off. Since methodology v0.6.0 a matched contract's weight tapers linearly to zero over its final 14 days, because a dated contract prices the calendar rather than the strait as its deadline arrives, and de-escalation-framed contracts get orientation-inverted so that reads as near-certain escalation. The taper also means these contracts leave the pool carrying almost no weight, so their departure is not a step in the published value. Since v0.7.29 the weight a contract loses passes to the contracts closing after it, in proportion to their volume, so weightRemaining is the taper factor on the contract's own volume and a later contract can carry more than its own volume. Full contract list: https://straits.live/api/v1/markets",
+                "note": "13 contracts feeding this forecast close within 14 days: polymarket \"Will the U.S. invade Iran before 2027?\" closes in 250h, $84.57M lifetime volume, carrying 74% of its volume as weight when its venue is active; polymarket \"Strait of Hormuz traffic returns to normal by December 31?\" closes in 250h, $19.38M lifetime volume, carrying 74% of its volume as weight when its venue is active; polymarket \"US announces end of Iranian blockade by December 31, 2026?\" closes in 250h, $8.61M lifetime volume, carrying 74% of its volume as weight when its venue is active; kalshi \"Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by the IMF PortWatch be above 60 before January 1, 2027? (Before Jan 1, 2027)\" closes in 245h, 5,917,499 contracts lifetime volume, carrying 73% of its volume as weight when its venue is active; polymarket \"Iran full airspace closure by December 31?\" closes in 250h, $2.22M lifetime volume, carrying 74% of its volume as weight when its venue is active; polymarket \"Will the US officially declare war on Iran by December 31, 2026?\" closes in 250h, $1.06M lifetime volume, carrying 74% of its volume as weight when its venue is active; polymarket \"Will Strait of Hormuz traffic not return to normal in 2026?\" closes in 250h, $0.49M lifetime volume, carrying 74% of its volume as weight when its venue is active; polymarket \"Iran charges Hormuz fees by December 31?\" closes in 250h, $0.40M lifetime volume, carrying 74% of its volume as weight when its venue is active; manifold \"Will the US invade Iran before the end of 2026?\" closes in 250h, $0.00M lifetime volume, carrying 74% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Will the U.S. deploy 1000 ground troops in Iran in 2026?\" closes in 245h, $0.00M lifetime volume, carrying 73% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Will America send troops to Iran?\" closes in 237h, $0.00M lifetime volume, carrying 71% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Strait of Hormuz traffic returns to normal by December 31? [Polymarket]\" closes in 221h, $0.00M lifetime volume, carrying 66% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight; manifold \"Will 200 or more ships cross the straight of Hormuz in a day in 2026?\" closes in 245h, $0.00M lifetime volume, carrying 73% of its volume as weight when its venue is active, its venue is stood down this tick so it currently carries no weight. Listed here only if it actually matches its venue's Escalation Forecast pattern set (see /methodology); a contract closing soon on a tracked venue that does not feed a component (e.g. it hits no escalation pattern, or Polymarket's dated-agreement exclusion) is left off. Since methodology v0.6.0 a matched contract's weight tapers linearly to zero over its final 14 days, because a dated contract prices the calendar rather than the strait as its deadline arrives, and de-escalation-framed contracts get orientation-inverted so that reads as near-certain escalation. The taper also means these contracts leave the pool carrying almost no weight, so their departure is not a step in the published value. Since v0.7.29 the weight a contract loses passes to the contracts closing after it, in proportion to their volume, so weightRemaining is the taper factor on the contract's own volume and a later contract can carry more than its own volume. Full contract list: https://straits.live/api/v1/markets",
                 "taperStartDays": 14
             },
             "reconciliation": {
-                "anchor24h": 54,
+                "anchor24h": 60,
                 "anchor24hMethodologyVersion": "0.7.30",
                 "anchor7dMethodologyVersion": "0.7.30",
-                "decayed": 55.89,
+                "decayed": 61.2,
                 "hoursSincePrevious": 0.17,
-                "note": "Components sum to rawComposite (\u03a3 score \u00d7 weight). No override applied this tick, so preDecayValue equals rawComposite. The published value applies anti-whipsaw smoothing: asymmetric decay (36h halflife) then per-24h rails (max +25 / -10). smoothedValue rounds to value (56). Method: https://straits.live/methodology#index-smoothing",
+                "note": "Components sum to rawComposite (\u03a3 score \u00d7 weight). No override applied this tick, so preDecayValue equals rawComposite. The published value applies anti-whipsaw smoothing: asymmetric decay (36h halflife) then per-24h rails (max +25 / -10). smoothedValue rounds to value (61). Method: https://straits.live/methodology#index-smoothing",
                 "overrideApplied": false,
-                "preDecayValue": 55.88,
-                "rawComposite": 55.88,
-                "smoothedValue": 55.89
+                "preDecayValue": 61.18,
+                "rawComposite": 61.18,
+                "smoothedValue": 61.2
             },
-            "value": 56
+            "value": 61
         }
     },
     "methodologyUrl": "https://straits.live/methodology#hormuz-index",
