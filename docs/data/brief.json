@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-23T16:52:12.476695+00:00",
+  "generated_at": "2026-12-24T16:50:58.629733+00:00",
   "stale": {
     "stale": null,
     "note": "no timestamp field found in status.json"
   },
   "alerts": [
-    "1 strike/closure event(s) in last 72h: US strikes commercial cargo ship in Strait of Hormuz",
-    "USO 2026-12-24 162.0P: vol 280 = 140.0x OI",
+    "7 strike/closure event(s) in last 72h: Three Indian sailors injured in attack on tanker off Oman",
+    "USO P/C 0.19 (-0.85 vs 5d avg)",
+    "USO 2026-12-24 121.0C: vol 412 = 412.0x OI",
+    "XLE P/C 0.27 (-0.43 vs 5d avg)",
     "XLE 2026-12-28 57.0C: vol 890 = 890.0x OI",
-    "XOM P/C 2.1 (+1.75 vs 5d avg)",
-    "XOM 2026-12-24 157.5P: vol 401 = 17.4x OI",
+    "XOM P/C 0.34 (-0.37 vs 5d avg)",
+    "XOM 2026-12-31 167.5C: vol 1350 = 270.0x OI",
     "FRO 2027-01-15 26.2C: vol 595 = 595.0x OI",
     "STNG 2027-01-15 42.5C: vol 840 = 840.0x OI",
-    "TNK P/C 0.97 (-0.54 vs 5d avg)",
     "INSW 2027-03-19 80.0C: vol 1180 = 1180.0x OI",
     "NAT 2027-01-15 4.0C: vol 1181 = 29.5x OI"
   ],
@@ -27,22 +28,31 @@
   },
   "prices": {
     "brent": {
-      "last": 88.54,
-      "chg_pct": -5.71
+      "last": 88.11,
+      "chg_pct": -2.8
     },
     "wti": {
-      "last": 81.42,
-      "chg_pct": -3.46
+      "last": 80.93,
+      "chg_pct": -0.44
     }
   },
   "options_flow": [
     {
       "symbol": "USO",
-      "spot": 137.46,
-      "call_vol": 9257,
-      "put_vol": 6506,
-      "pc_ratio": 0.7,
+      "spot": 136.48,
+      "call_vol": 27245,
+      "put_vol": 5125,
+      "pc_ratio": 0.19,
       "unusual": [
+        {
+          "expiry": "2026-12-24",
+          "type": "C",
+          "strike": 121.0,
+          "vol": 412,
+          "oi": 1,
+          "vol_oi": 412.0,
+          "iv": 1.836
+        },
         {
           "expiry": "2026-12-24",
           "type": "P",
@@ -50,55 +60,46 @@
           "vol": 280,
           "oi": 2,
           "vol_oi": 140.0,
-          "iv": 1.518
+          "iv": 2.059
         },
         {
-          "expiry": "2026-12-23",
+          "expiry": "2026-12-31",
           "type": "C",
-          "strike": 119.0,
-          "vol": 345,
-          "oi": 3,
-          "vol_oi": 115.0,
-          "iv": 2.115
+          "strike": 142.0,
+          "vol": 4056,
+          "oi": 127,
+          "vol_oi": 31.9,
+          "iv": 0.283
+        },
+        {
+          "expiry": "2026-12-30",
+          "type": "C",
+          "strike": 165.0,
+          "vol": 1510,
+          "oi": 53,
+          "vol_oi": 28.5,
+          "iv": 0.523
         },
         {
           "expiry": "2026-12-24",
-          "type": "P",
-          "strike": 161.0,
-          "vol": 284,
-          "oi": 4,
-          "vol_oi": 71.0,
-          "iv": 1.491
-        },
-        {
-          "expiry": "2026-12-23",
           "type": "C",
-          "strike": 137.0,
-          "vol": 680,
-          "oi": 55,
-          "vol_oi": 12.4,
-          "iv": 0.218
-        },
-        {
-          "expiry": "2026-12-23",
-          "type": "C",
-          "strike": 120.0,
-          "vol": 307,
-          "oi": 86,
-          "vol_oi": 3.6,
-          "iv": 2.104
+          "strike": 142.0,
+          "vol": 2015,
+          "oi": 131,
+          "vol_oi": 15.4,
+          "iv": 0.336
         }
       ],
       "pc_avg5": 1.04,
-      "pc_shift": -0.34,
-      "pc_flag": false
+      "pc_shift": -0.85,
+      "pc_flag": true
     },
     {
       "symbol": "XLE",
-      "spot": 61.6,
-      "call_vol": 1824,
-      "put_vol": 1385,
-      "pc_ratio": 0.76,
+      "spot": 62.0,
+      "call_vol": 2011,
+      "put_vol": 535,
+      "pc_ratio": 0.27,
       "unusual": [
         {
           "expiry": "2026-12-28",
@@ -107,76 +108,85 @@
           "vol": 890,
           "oi": 0,
           "vol_oi": 890.0,
-          "iv": 0.561
+          "iv": 0.738
+        },
+        {
+          "expiry": "2026-12-24",
+          "type": "C",
+          "strike": 61.0,
+          "vol": 416,
+          "oi": 175,
+          "vol_oi": 2.4,
+          "iv": 0.469
         }
       ],
-      "pc_avg5": 0.96,
-      "pc_shift": -0.2,
-      "pc_flag": false
+      "pc_avg5": 0.7,
+      "pc_shift": -0.43,
+      "pc_flag": true
     },
     {
       "symbol": "XOM",
-      "spot": 159.43,
-      "call_vol": 1773,
-      "put_vol": 3731,
-      "pc_ratio": 2.1,
+      "spot": 159.61,
+      "call_vol": 10225,
+      "put_vol": 3446,
+      "pc_ratio": 0.34,
       "unusual": [
         {
-          "expiry": "2026-12-24",
-          "type": "P",
-          "strike": 157.5,
-          "vol": 401,
-          "oi": 23,
-          "vol_oi": 17.4,
-          "iv": 0.165
-        },
-        {
           "expiry": "2026-12-31",
-          "type": "P",
-          "strike": 148.0,
-          "vol": 576,
-          "oi": 55,
-          "vol_oi": 10.5,
-          "iv": 0.272
-        },
-        {
-          "expiry": "2026-12-31",
-          "type": "P",
-          "strike": 147.0,
-          "vol": 294,
-          "oi": 53,
-          "vol_oi": 5.5,
-          "iv": 0.283
+          "type": "C",
+          "strike": 167.5,
+          "vol": 1350,
+          "oi": 5,
+          "vol_oi": 270.0,
+          "iv": 0.213
         },
         {
           "expiry": "2026-12-24",
           "type": "P",
           "strike": 160.0,
-          "vol": 329,
+          "vol": 837,
           "oi": 77,
-          "vol_oi": 4.3,
-          "iv": 0.151
+          "vol_oi": 10.9,
+          "iv": 0.125
         },
         {
-          "expiry": "2026-12-24",
+          "expiry": "2026-12-31",
+          "type": "P",
+          "strike": 148.0,
+          "vol": 579,
+          "oi": 55,
+          "vol_oi": 10.5,
+          "iv": 0.348
+        },
+        {
+          "expiry": "2026-12-31",
+          "type": "P",
+          "strike": 157.5,
+          "vol": 537,
+          "oi": 83,
+          "vol_oi": 6.5,
+          "iv": 0.18
+        },
+        {
+          "expiry": "2026-12-31",
           "type": "C",
-          "strike": 145.0,
-          "vol": 256,
-          "oi": 87,
-          "vol_oi": 2.9,
-          "iv": 0.938
+          "strike": 162.5,
+          "vol": 1570,
+          "oi": 248,
+          "vol_oi": 6.3,
+          "iv": 0.193
         }
       ],
-      "pc_avg5": 0.35,
-      "pc_shift": 1.75,
+      "pc_avg5": 0.71,
+      "pc_shift": -0.37,
       "pc_flag": true
     },
     {
       "symbol": "FRO",
-      "spot": 50.02,
-      "call_vol": 52879,
-      "put_vol": 3539,
-      "pc_ratio": 0.07,
+      "spot": 51.5,
+      "call_vol": 52437,
+      "put_vol": 1162,
+      "pc_ratio": 0.02,
       "unusual": [
         {
           "expiry": "2027-01-15",
@@ -185,7 +195,7 @@
           "vol": 595,
           "oi": 0,
           "vol_oi": 595.0,
-          "iv": 1.063
+          "iv": 0.5
         },
         {
           "expiry": "2027-01-15",
@@ -194,7 +204,7 @@
           "vol": 517,
           "oi": 0,
           "vol_oi": 517.0,
-          "iv": 2.531
+          "iv": 0.5
         },
         {
           "expiry": "2027-01-15",
@@ -203,7 +213,7 @@
           "vol": 1410,
           "oi": 3,
           "vol_oi": 470.0,
-          "iv": 2.229
+          "iv": 1.396
         },
         {
           "expiry": "2027-01-15",
@@ -221,19 +231,19 @@
           "vol": 225,
           "oi": 2,
           "vol_oi": 112.5,
-          "iv": 0.625
+          "iv": 0.769
         }
       ],
       "pc_avg5": 0.04,
-      "pc_shift": 0.03,
+      "pc_shift": -0.02,
       "pc_flag": false
     },
     {
       "symbol": "STNG",
-      "spot": 80.22,
-      "call_vol": 2141,
-      "put_vol": 865,
-      "pc_ratio": 0.4,
+      "spot": 81.15,
+      "call_vol": 2069,
+      "put_vol": 448,
+      "pc_ratio": 0.22,
       "unusual": [
         {
           "expiry": "2027-01-15",
@@ -242,7 +252,7 @@
           "vol": 840,
           "oi": 0,
           "vol_oi": 840.0,
-          "iv": 0.992
+          "iv": 1.471
         },
         {
           "expiry": "2027-01-15",
@@ -251,30 +261,30 @@
           "vol": 420,
           "oi": 3,
           "vol_oi": 140.0,
-          "iv": 0.906
+          "iv": 1.393
         }
       ],
-      "pc_avg5": 0.38,
-      "pc_shift": 0.02,
+      "pc_avg5": 0.36,
+      "pc_shift": -0.14,
       "pc_flag": false
     },
     {
       "symbol": "TNK",
-      "spot": 93.6,
-      "call_vol": 380,
-      "put_vol": 369,
-      "pc_ratio": 0.97,
+      "spot": 94.48,
+      "call_vol": 386,
+      "put_vol": 353,
+      "pc_ratio": 0.91,
       "unusual": [],
-      "pc_avg5": 1.51,
-      "pc_shift": -0.54,
-      "pc_flag": true
+      "pc_avg5": 1.18,
+      "pc_shift": -0.27,
+      "pc_flag": false
     },
     {
       "symbol": "INSW",
-      "spot": 106.92,
-      "call_vol": 1472,
-      "put_vol": 368,
-      "pc_ratio": 0.25,
+      "spot": 109.86,
+      "call_vol": 1488,
+      "put_vol": 319,
+      "pc_ratio": 0.21,
       "unusual": [
         {
           "expiry": "2027-03-19",
@@ -283,19 +293,19 @@
           "vol": 1180,
           "oi": 1,
           "vol_oi": 1180.0,
-          "iv": 0.552
+          "iv": 0.623
         }
       ],
-      "pc_avg5": 0.33,
-      "pc_shift": -0.08,
+      "pc_avg5": 0.31,
+      "pc_shift": -0.1,
       "pc_flag": false
     },
     {
       "symbol": "NAT",
-      "spot": 7.47,
-      "call_vol": 3248,
-      "put_vol": 855,
-      "pc_ratio": 0.26,
+      "spot": 7.65,
+      "call_vol": 2298,
+      "put_vol": 1021,
+      "pc_ratio": 0.44,
       "unusual": [
         {
           "expiry": "2027-01-15",
@@ -304,25 +314,7 @@
           "vol": 1181,
           "oi": 40,
           "vol_oi": 29.5,
-          "iv": 2.867
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "C",
-          "strike": 1.5,
-          "vol": 208,
-          "oi": 17,
-          "vol_oi": 12.2,
-          "iv": 6.656
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "C",
-          "strike": 3.5,
-          "vol": 1180,
-          "oi": 119,
-          "vol_oi": 9.9,
-          "iv": 3.336
+          "iv": 1.609
         },
         {
           "expiry": "2027-04-16",
@@ -331,110 +323,110 @@
           "vol": 500,
           "oi": 281,
           "vol_oi": 1.8,
-          "iv": 0.561
+          "iv": 0.547
         }
       ],
-      "pc_avg5": 0.17,
-      "pc_shift": 0.09,
+      "pc_avg5": 0.19,
+      "pc_shift": 0.25,
       "pc_flag": false
     }
   ],
   "events": [
     {
-      "time": "2026-12-23T16:25:11+00:00",
-      "type": "ship_incident",
-      "severity": "low",
-      "title": "Two more violating tankers catch fire in Strait of Hormuz: IRGC Navy",
-      "source": "IRNA News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TcG1xSmNmS2o4M3ZWa0wxT1FrOEJnRm9pQ2tJY0U2VE53MVE5aGZXTmhneGxQWXVQaV94b0Y3SGZqbUlKNEJSR0pZY0lLLS1RbXZZM21WRWNNVDAzLUVDZ21NaGQ?oc=5"
-    },
-    {
-      "time": "2026-12-23T14:50:00+00:00",
-      "type": "ship_incident",
-      "severity": "low",
-      "title": "Iran: 3 oil tankers on fire after hitting mines east of Strait of Hormuz",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4aEVURm5QV1g2WGUxM01zZnVtdjNaUDdTdXpEckEtN0wzZ2tZbWxvek1uUEZBRW1hNTV6UEk1UFFaQWFXOVFpVURyN1pncGZTQjZhUDFSQlFrZ3NuUkF3cNIBXEFVX3lxTE1hY1VhR2RzS1BWRGxtb3V1T1NBNXk0cUFhdElxd2F0clVuOFotdXlTWS1nT2ZfVW0yeFNSRnhnaXdpb25kMDRyV1IwMGx5Z21aaWltck5NN0VXQTV2?oc=5"
-    },
-    {
-      "time": "2026-12-23T14:43:05+00:00",
+      "time": "2026-12-24T16:04:11+00:00",
       "type": "ship_incident",
       "severity": "high",
-      "title": "Gas Carrier Catches Fire in Strait of Hormuz",
-      "source": "WANA \u00b7 Tehran state media",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ka1BKT0NyOUNDaDFCOXQtbFg4ZnpDa1R5dHBxNTM0TkptMTRzNDh6cjEtb3Q0R2xXNVUxaDVhQ1pRaXdGaG1qNzg2M210LTR1Vk1jVng0WW44YmoxeUhodVU1MmJRVzZ4d3dJN2FHQThuQQ?oc=5"
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
     },
     {
-      "time": "2026-12-23T14:15:08.571000+00:00",
-      "type": "ship_incident",
-      "severity": "low",
-      "title": "Six tankers ablaze after breaching rules in Hormuz Strait, Oman Sea: Iranian Navy",
-      "source": "Press TV \u00b7 Tehran state media",
-      "url": "https://presstv.co.uk/Detail/2026/12/23/783889/six-oil-tankers-on-fire-after-violating-maritime-regulations-in-strait-of-hormuz-iranian-navy"
+      "time": "2026-12-24T16:03:13+00:00",
+      "type": "strike",
+      "severity": "medium",
+      "title": "Three Indian sailors injured in attack on tanker off Oman",
+      "source": "www.thenationalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTlPMkRHYl9Rdzlpb2tQck9mZGd2VlJoS0VtZUZXS1N6cUZMZzFGbXhWR0NCbjBESDdwN1lIM1JYd1ZMQzhYeldyVkhaT2IyNzJQUHV3SGNsMVFQdjl5eUNTYTJ1V1VsLXM2NnJRUnpiVVROck4wQ28zbWdCM05ZODlDcDZ4WnRNUnpiMnFJdy16aTBMb201ZmpPSjZaV3NIWGhrMG40WV9vMGdVUVdVTg?oc=5"
     },
     {
-      "time": "2026-12-23T14:10:47+00:00",
-      "type": "ship_incident",
-      "severity": "low",
-      "title": "Iranian Army Reports Three More Tankers Hit Naval Mines Near Strait of Hormuz",
-      "source": "Tasnim \u00b7 Tehran state media",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnRpeEU0ZDEwVXJQUGVpNW1GVEpzU0pJWlc4M1k0d3lBcGEzSkdHUDhTTm9sSXl2N1JRXzJ4WXJkNloyQVpuQWFURmlMcnAxMnY2NWlHZ0hMNDJpSlRBLUp5Zmo4QmNJZE9TZ19zcGk4WDZTNWRFUS1Ib3VSSUxfWTVIdUVlS3c0YW5OSHNMd21SSEcxdkljMTN1UWE5MnVjRVBnUFE0LURfSHZ1aWRuVzI2N2tQZk1MUXYxUlJJUG01cmc0S3BIaTV30gHPAUFVX3lxTE9WT1puZDlDeXRPUWI0TENzRE1Pa3Y5MkFlZVBMREhoOVdZYV8tOTZCUmFOc2ZlZjBqQUpuZk10eDNZQWZ0UE5zQVJON1RqN2FtYkY3bWU1SDRRbVNOQzlfa0hueFRJQjN5cXk5UElrV0J0b3NLcFMxbXVVSFpPQ195dGh6bEZIVjVQeG9rdDNMY0swdGw1Rmg4Sm9vTWpXUTVOdnh5Snp3cTdUUE1BaTV3V3BhT0p1RHk5N243cXY5Q1hGYW5hVG1SbTdGT281Yw?oc=5"
-    },
-    {
-      "time": "2026-12-23T13:47:15+00:00",
-      "type": "ship_incident",
-      "severity": "low",
-      "title": "Iran's Army says 3 more \"violating\" oil tankers ablaze in Hormuz Strait",
-      "source": "Xinhua",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mYjNZRF92TXFLNzNpYW43dGZuOWp1VzdmaTQtY2FZall6ajhSb09LRmVQeklOOXlHUTltRFhpU1BDZmJmQzBDZEZMOEtISVNkUHBIOUVYbHJiSlZmbkZnV000eDJPN0lkZ3NDOGlud01UVnowNzA5Zy1VMEc?oc=5"
-    },
-    {
-      "time": "2026-12-23T13:44:17+00:00",
-      "type": "negotiation",
-      "severity": "low",
-      "title": "Gulf Energy Maritime Set for New Ownership in $875M Deal",
-      "source": "MarineLink",
-      "url": "https://www.marinelink.com/news/gulf-energy-maritime-set-new-ownership-m-545317"
-    },
-    {
-      "time": "2026-12-23T13:16:00+00:00",
+      "time": "2026-12-24T14:48:00+00:00",
       "type": "strike",
       "severity": "high",
-      "title": "US strikes commercial cargo ship in Strait of Hormuz",
-      "source": "KING5.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUFTUlFIU0o3ZTR1SWpHeVFqamwydDJMOE45WTdHdmxvWF9yc1dpb0tQR0ttMkhYYjZJLUFxNDVxQmVxUU5ZRnlUNW9SWkFaNldVaWhtSS1iNGlwTmdUbW5fMDllcndMVWJoU2dsZWJZcFRyX3l5dlJWNzNDazlwOXVPUE9kUTVQMmJiSWFUWUpWaUhvdlhXLXczZGNNSXJJY1NmcG1hOHhQUVZvZXZ2dE1oRmhQaWlIazMyX1Qtb2RpRlRzWmUxQy1jdDlYTHQ5TmtwaG9RcWN3a0ZneGNwNDR1RlRvcEg5WHc?oc=5"
+      "title": "Two Indian seafarers missing after projectile attack on oil tanker in Gulf of Oman: Sonowal",
+      "source": "Big News Network.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUVlQZ3FpRDBUSk42QkFHWHBGYjNYQkJZTmpyMnlXSjFuMWd0QkN5czZUaUFSaHFDRDU2MkpJbUVwVkU5X25TS1Nnd2J3WXZrRFZHTnIzYkE5YkttTW1HQm1hLTE3VUxnVUd2REktQTk3Qk1YZUl4blZ2MU5LLWtseFZ3Y2xKWUJsVHV3emJDb251MkR0RkNZRDJpcnpPcDRlVjNOcHljMkI0Z2dKQ3dlcGhUaFR5a29uRTdzUXRZSnVFcGl5SXVCN2tNcGZiaDM1Y0E?oc=5"
     },
     {
-      "time": "2026-12-23T12:48:25+00:00",
+      "time": "2026-12-24T14:45:38+00:00",
       "type": "ship_incident",
-      "severity": "low",
-      "title": "Three more violating tankers catch fire east of Strait of Hormuz",
-      "source": "IRNA \u00b7 Tehran state media",
-      "url": "https://en.irna.ir/news/86357526/Three-more-violating-tankers-catch-fire-east-of-Strait-of-Hormuz"
+      "severity": "high",
+      "title": "Oil Tanker Hit By Projectile In Gulf Of Oman, Two Indians Missing",
+      "source": "News Mobile",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnlhYzBxcjlNS1J5TEFObjc1RWFLRXVUdEF5M3QtdDVfaXlBNTNiLWZrdkc0d0dsN19zZEhXci1penRwUTZFcUNWbThvSnQxN0J3ZjJBa3pVYjlUYXlFa3Nqenl5dW92b000Y3pEenhObUlKUVRXWXVuaEpjdUE0aVlkeVhYTGZQZzRYYVJtVkY0a0Zrd0lqQW1YTF9XQQ?oc=5"
     },
     {
-      "time": "2026-12-23T12:47:15+00:00",
-      "type": "ship_incident",
-      "severity": "low",
-      "title": "2 \"violating\" oil tankers explode after hitting mines in Hormuz Strait: Iran's IRGC",
-      "source": "\u5df4\u58eb\u7684\u5831",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3BYZlJhOUV4SWJwNTlFWlhaajdyRWZaUzg1QnVCVTBCYnNlR3QyeUZ4MzhYRm5pbW0xM0tsU2dmQnc3bFVnWk5mVFdLbm54QlFSR3AzYXJTSHlrVlNXMlVjbVZjSHk3MjFIaXhVNVhkOG9NQS1wYjlRR0dHQ2M3M1FJdUZYZkJFTGRSRHYtYkRwSTVjZFRjSjBnTkJES0lCMHZHMHMyNkx2a0E1Qm5pVzc1cjlvelZoQW11RndJNEdrRVZEdUQxems1cw?oc=5"
+      "time": "2026-12-24T14:24:00+00:00",
+      "type": "strike",
+      "severity": "high",
+      "title": "\"These attacks must end\": India condemns strike as 2 Indian seafarers go missing after ship attacked in Gulf of Oman",
+      "source": "ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWkd5eENVR1d5OFJqcC1vbUZvRmFtZGlOTVNrRTdYMXEwUGtPS2pGYXlCLXlhNDZfcjlOWkFlOGs0WWJFQjFFNHlKRkxpUWdYZDRFSFJVWDN1RjBqaUU3cE84M3NMeGFDTHl1dUdKMXdGNHByTzRXTjdHbFhYMVU0OU9xb0duaUh4WGxWdEliT0drSUo5bFNXeEx2TUI0V1hEd0M1Y01SdU5LY01HZmlYQ0VNY2FtaE1WWlFYWkFQdVlQLW5QWjdZby16R2Z3aGtxSWFaNU1OaGUzRXJiQUsza3RNZ3RuaXNYcHR1a2R4c0RFZXpJUDZUd19MWQ?oc=5"
     },
     {
-      "time": "2026-12-23T12:24:35+00:00",
-      "type": "ship_incident",
+      "time": "2026-12-24T14:20:00+00:00",
+      "type": "strike",
       "severity": "low",
-      "title": "2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says",
-      "source": "T\u00fcrkiye Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnZpQmZGMi0zMWttSTBvTkZCNUVqSnBMOTZjbjA1RnpyTDhvZWZYdzNlOXY2dVlmaDlqeWlXdTVQX2s3d05PU3U1R3V0NFFudVZJazR5eGNUeGIzbGtnbWtvMWlPcWpHV2xPWEo4Vk02anh2b0x6cmdWdXpuVnd6ZW1qWm42MWVaZ21TTmxsVkdnNXlRVTZTd1oxOGV4Z3I0REJXblF6bXNfaHcxT3BlUnpBVkJkZw?oc=5"
+      "title": "IRGC says it destroyed US unmanned ship in Strait of Hormuz #worldnow",
+      "source": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGcnhHMXF4RnN2MFIxZWtudG9NOVNSRUpGaGlzQ19scTJmUGROZTZ6Tms2Y2JHY29WQ09YUEktY3JESC1PY0dEeEZ0VzFscnc2bm5QeFZ1dWY3cnEtVG9Yb9IBXEFVX3lxTFBMRmZ2UllxS19LdzhpNWpDZ1JGeW1YZHdWNy14bFp3Wk4zNWFISVVPeldjQ2I1NVlQanllU3RiWmpmbW9mUHNZTXQ2VVA4MUdjdTEzWTZXWjJoN1l6?oc=5"
     },
     {
-      "time": "2026-12-23T12:20:32+00:00",
+      "time": "2026-12-24T13:57:49+00:00",
+      "type": "strike",
+      "severity": "high",
+      "title": "2 Indian Sailors Missing After Projectile Strike On Tanker In Gulf of Oman",
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2RBX0pWejRvZ3FEZllZZGdsem02YkxOeDBiN3ZmUnd4a3BPZ2lGeU1GYjllbGEtN2kyT0lXOUgtS2NPZ3BrZ2lmNnZYWWZIVU9PU1hQWlBuV2VXc0dmYTRiNlhyRTFrVEQzckx3WlNZNEh2TkkyckVzZUVIRG1qb3RpYmhVN1RuaGdqNVItWGdXeHRLalh4WlN5RWFJU21oMno2LVZIYWJZQmRUZmo4YXRKbHFzZ9IBvgFBVV95cUxPbmZMcEJnZV9zU2o3OU11NzdSRF8yRGJmNkl6TS04bk1kenFIaFVQdE8zRlhBMzJtNEFWb2E3d19BdkNrNkQyY0RPQXpYd3Q3VjhkNXcxYnRBcE53UG5SdnQtV2IzandZdkVKTjVBZU02MXk2ODBhb3g5RFlGWFRWUm9LZXQxMkYyVThxOTdRTlNVcmhMdTRrQnRQRXYwNlNtMTVrR0o1S0NJUm5HRnM2VXR1Vkl1czdSN2ZTRm9n?oc=5"
+    },
+    {
+      "time": "2026-12-24T13:30:51+00:00",
+      "type": "ship_incident",
+      "severity": "medium",
+      "title": "\u20182 Indian sailors missing\u2019: Oil tanker carrying 13 Indians hit in Gulf of Oman",
+      "source": "News9live",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZTFJTTJnQVBSQjhSSEJ2bjJjOE5PWVdvNXctQzJoQVFLUHQ1dVc5enZXVkVlSUNFdUFwY2NqUS1CaU55LWpBWHVBMzE5Mm5FOWk3bHpVZ0gxR0JNQTdyVE5PLXVKYVYzaFZPZlFVeXNsY1ZPaWNmZWpKVURDalhoT1BNMWpObjVoWm5fRnRINkpsa3Rqa0s3LU1XNC1Kd3FmZXRHMlVmZXl0YkV4S0w2WGxaSGYxd9IBuwFBVV95cUxPWWdPUnJhYWJNSVB5OVFqWjdBUkZHNFRXTklvYm00TWZWX0ROUk1CSmhlZnB3VVYtTjhjRXZWaFJwUXVpWUFZMlpQU0F3bWctWHFRRTBhR1d0dU1WbDBpQVNuVlNnaHpVd0RqOXdrLXBxTGo5X09HeFdKdjJ5YXFad2FwT2x5cXhmOHlHUUF0cU81aWc2andCSDVWaUxXbUFsWU1EN3ZPaF8wdkJPWVFqMkRWWjhwVXV4azNZ?oc=5"
+    },
+    {
+      "time": "2026-12-24T13:26:04+00:00",
+      "type": "strike",
+      "severity": "low",
+      "title": "Iran\u2019s Revolutionary Guards Say They Destroyed US Unmanned Vessel in Strait of Hormuz",
+      "source": "ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORV9HbkJqMXVLMWtQTEsyNWFJQjdHVlR5dUVjd25iWkYweTVnejZyMlpqZU1BT3BVVmE3Sk1WRl9QcWdGS3lxbHJyQTQ3dlUtOTNNdzFCR3dOeFhEVHVfYkY1MXZBNjdabTNHQ0RoNy1pdHBsMTVZbXRzSF81ampIcUNkb2RiM2p1OUtyWDFzTGlUR1RMckxhUWtDZGtUWkd1SnQwQVZOU1VWSzIyU1FOaVZoeFp6bnJhVUZsd25lNXZwMS05RVFF?oc=5"
+    },
+    {
+      "time": "2026-12-24T13:24:16+00:00",
       "type": "ship_incident",
       "severity": "low",
-      "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz",
-      "source": "Anadolu Ajans\u0131",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5"
+      "title": "Iran Says Four More Tankers Hit Sea Mines Near Strait of Hormuz",
+      "source": "The Diplomatic Insight",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnpTakhsZTdmb1RpNXl5R2dKcmQ2Y2RpeHpZb0E5TVFoWkxQWmtkYk1WZTNVQWpWR2Y1aXVEd3RDQkVtT3JSMFU4cWNWc2JDUTlXOTB6RWNWby0yVjgxOFU0Zmp5NWJ3bzFsTV9qVTRzM3RFN0Zmb0dqVlRwTGRNTnVoZ1dIUGpLeXRBMENnRUM?oc=5"
+    },
+    {
+      "time": "2026-12-24T13:14:33+00:00",
+      "type": "strike",
+      "severity": "high",
+      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+      "source": "gCaptain",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14ZVMxc0RiNjVXd0FIb0ZxdXhNU0t2UU00U3hndi1JbDJERUliSkJ0Y1dyM3hGQkZiWGQydllybGZpcVY0VjdKUi1jdnBIWEs1eWRtUEVSSzdMZDBtQWNLMVp5TGQtMEpPMXNzV1BfQQ?oc=5"
+    },
+    {
+      "time": "2026-12-24T13:11:00+00:00",
+      "type": "ship_incident",
+      "severity": "high",
+      "title": "Two Indian seafarers missing after oil tanker hit by projectile off Oman; 3 injured",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZXFXYUczLXBFYWJGYWdObFVJMUxRLXNhelMwcGhKeUxkbFRTOTB0bGMxYUFjZWNTVHpsWFdVUXp0THJyYjNVNTlkNm16VE0tQzBGUWJjQmF6QnZmdkxleldid3FHd2VZOGpPT2ZieF92UXNpYm5zd0puMmFqUUxCSnR3T0dhRFdObVhfMjlCdlJ0Y1pzSHE3TDdHdGRwX3pOLTc5WFdneFZ2Rk5Xc21tclc0dXJlSHBqdVlZTXljTEdmOHJsQmtYUElJYkVvWmFPVVlGR2hDQ3BISGt4VDFuUUlZMjZYdHB3TmdkT3ExU0_SAfABQVVfeXFMTmVxV2FHMy1wRWFiRmFnTmxVSTFMUS1zYXpTMHBoSnlMZGxUUzkwdGxjMWFBY2VjU1R6bFhXVVF6dExycmIzVTU5ZDZtelRNLUMwRlFiY0JhekJ2ZnZMZXpXYndxR3dlWThqT09mYnhfdlFzaWJuc3dKbjJhalFMQkp0d09HYURXTm1YXzI5QnZSdGNac0hxN0w3R3RkcF96Ti03OVhXZ3hWdkZOV3NtbXJXNHVyZUhwanVZWU15Y0xHZjhybEJrWFBJSWJFb1phT1VZRkdoQ0NwSEhreFQxblFJWTI2WHRwd05nZE9xMVNP?oc=5"
     }
   ],
   "firms": {
